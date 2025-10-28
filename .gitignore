@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/ConsoleApp2/credentials.json
+/ConsoleApp2/secret.json
+/ConsoleApp2/token.json
